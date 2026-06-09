@@ -6,7 +6,7 @@ An interactive **Sales Dashboard** built in Microsoft Excel using a retail datas
 
 ## 🖼️ Dashboard Preview
 
-![Sales Dashboard](./dashboard_preview.png)
+![Sales Dashboard](./dashboard_preview.jpeg)
 
 ---
 
